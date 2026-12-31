@@ -19,7 +19,8 @@ deliverables/*
 *.sqlite-wal
 
 # Submissions & heavy artifacts
-submission*.*
+/submission*.*
+!src/utils/submission_io.py
 *.zip
 p1_annotation_labeled.csv
 
@@ -57,8 +58,16 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Environments
+# Environments & Secrets
 .env
+.env.*
+!.env.example
+data/proxy_credentials/
+kaggle.json
+*.pem
+*.key
+*.p12
+*.pfx
 .venv
 env/
 venv/

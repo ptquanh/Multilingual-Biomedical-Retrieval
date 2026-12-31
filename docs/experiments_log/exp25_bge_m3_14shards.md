@@ -19,7 +19,7 @@
     - `tier 1`: 10 khối (`0-100k` → `900-1000k`, tương đương 1.0M docs).
     - `tier 2`: 4 khối (`0-100k`, `100-200k`, `200-300k`, `300-400k`, tương đương 400k docs).
   - **Thời gian tìm kiếm:** Hoàn thành toàn bộ 14 shards trong **237.65 giây (~4 phút)**.
-  - **File nén đầu ra:** [`submission_bgem3_hybrid_w02_14shards.zip`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/submission_bgem3_hybrid_w02_14shards.zip) dung lượng **92.45 MB** (đạt chuẩn an toàn `< 100 MB`).
+  - **File nén đầu ra:** `submission_bgem3_hybrid_w02_14shards.zip` dung lượng **92.45 MB** (đạt chuẩn an toàn `< 100 MB`).
 - **Kết quả:**
   - `FINAL_SCORE: 0.2111` _(Tương đương mốc 0.2121 của Exp 21)_
   - `DOCS_F2MACRO: 0.2221` | `DOCS_PRECISION: 0.1791` | `DOCS_RECALL: 0.2862`

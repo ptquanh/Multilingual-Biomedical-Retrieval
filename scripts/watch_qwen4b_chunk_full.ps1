@@ -1,6 +1,7 @@
 param(
     [ValidateRange(30, 1800)]
     [int]$PollSeconds = 180,
+    [string]$Owner = $env:KAGGLE_USERNAME,
     [switch]$Once
 )
 
@@ -8,7 +9,9 @@ $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path -Parent $PSScriptRoot
 Set-Location $repoRoot
 
-$owner = 'tramanhofficial'
+if ([string]::IsNullOrWhiteSpace($Owner)) {
+    throw "Missing Kaggle owner. Pass -Owner <kaggle_username> or set KAGGLE_USERNAME."
+}
 $inputPairs = 'data/kaggle_inputs/qwen4b_chunks_full_v1/qwen_chunk_pairs.parquet'
 $launched = [System.Collections.Generic.HashSet[int]]::new()
 $audited = [System.Collections.Generic.HashSet[int]]::new()
@@ -16,7 +19,7 @@ $audited = [System.Collections.Generic.HashSet[int]]::new()
 
 function Get-Slug([int]$Index) {
     $partNumber = '{0:D2}' -f ($Index + 1)
-    return "$owner/r2ai-qwen4b-original-chunks-full-part-$partNumber"
+    return "$Owner/r2ai-qwen4b-original-chunks-full-part-$partNumber"
 }
 
 function Get-KernelState([int]$Index) {

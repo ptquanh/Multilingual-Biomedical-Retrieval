@@ -20,7 +20,7 @@
     - Tự động prune danh sách ứng viên (giữ top 150) và gọi `gc.collect()` sau mỗi shard, giúp RAM duy trì ổn định ở mức an toàn < 2.5 GB trong suốt quá trình xử lý 20 shards.
   - **Dữ liệu quét:** Toàn bộ **20 khối chỉ mục (shards)** trong `data/indices` (14 khối Tier 1: `0-100k` $\to$ `1400k` và 6 khối Tier 2: `0-100k` $\to$ `600k`).
   - **Thời gian tìm kiếm:** **540.88 giây (~9 phút)**.
-  - **File nén nộp bài:** [`submission_bgem3_hybrid_w02_20shards.zip`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/submission_bgem3_hybrid_w02_20shards.zip) (dung lượng **92.24 MB** đạt chuẩn an toàn `< 100 MB`).
+  - **File nén nộp bài:** `submission_bgem3_hybrid_w02_20shards.zip` (dung lượng **92.24 MB** đạt chuẩn an toàn `< 100 MB`).
 - **Kết quả Thực tế (Chấm trên hệ thống BTC):**
   - **`FINAL_SCORE: 0.2423`**
   - `DOCS_F2MACRO: 0.2582` | `DOCS_PRECISION: 0.2099` (20.99% - **Kỷ lục Precision mới** 🥇) | `DOCS_RECALL: 0.3337` (33.37%)

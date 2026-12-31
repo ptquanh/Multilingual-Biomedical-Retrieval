@@ -17,7 +17,7 @@
     ```
   - **Mô hình:** `BAAI/bge-m3` (FP16) kết hợp song ngữ Việt - Trung (`query_zh`) với Max-pooling Lexical Weights.
   - **Dữ liệu quét:** Toàn bộ **19 khối chỉ mục (shards)** trong `data/indices` (13 khối Tier 1 và 6 khối Tier 2).
-  - **File nén nộp bài:** [`submission_bgem3_hybrid_w02_19shards.zip`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/submission_bgem3_hybrid_w02_19shards.zip) (dung lượng **92.85 MB** đạt chuẩn an toàn `< 100 MB`).
+  - **File nén nộp bài:** `submission_bgem3_hybrid_w02_19shards.zip` (dung lượng **92.85 MB** đạt chuẩn an toàn `< 100 MB`).
 - **Kết quả Thực tế (Chấm trên hệ thống BTC):**
   - **`FINAL_SCORE: 0.2441`** 🥇 (Thiết lập kỷ lục mới ALL-TIME HIGH, bứt phá ngoạn mục từ 0.2146 của Exp 26)
   - `DOCS_F2MACRO: 0.2604` | `DOCS_PRECISION: 0.2059` | `DOCS_RECALL: 0.3395` (33.95%)

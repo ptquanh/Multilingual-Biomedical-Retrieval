@@ -8,7 +8,7 @@
 
 ## 1. Bản Chất Vấn Đề & Thách Thức Trong Medical IR
 
-Khi phân tích 1,200 câu hỏi trong tập [`data/raw/btc_provided/query.parquet`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/data/raw/btc_provided/query.parquet), các thuật ngữ y khoa xuất hiện với tần suất dày đặc và phân bổ theo các nhóm lâm sàng phức tạp:
+Khi phân tích 1,200 câu hỏi trong tập [`data/raw/btc_provided/query.parquet`](../../data/raw/btc_provided/query.parquet), các thuật ngữ y khoa xuất hiện với tần suất dày đặc và phân bổ theo các nhóm lâm sàng phức tạp:
 
 ```mermaid
 graph TD

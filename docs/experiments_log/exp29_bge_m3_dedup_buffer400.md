@@ -3,7 +3,7 @@
 # Exp 29: BGE-M3 Linear Hybrid (Fix Shard Duplicate, Nâng Buffer 400 & Nạp Tier 2 600-700k) 🚀🎯⚡
 
 - **Mục tiêu:**
-  - Triển khai **Hướng 1** theo chiến lược tối ưu hóa [`docs/improvement_strategy_and_exp29.md`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/docs/improvement_strategy_and_exp29.md).
+  - Triển khai **Hướng 1** theo chiến lược tối ưu hóa [`docs/improvement_strategy_and_exp29.md`](../improvement_strategy_and_exp29.md).
   - Tự động nhận diện và loại bỏ 2 shard bị trùng lặp 100% (`tier 1/100-200k` và `tier 1/1400-1500k`) để giải phóng slot bị nhân đôi điểm số trong candidate pool.
   - Mở rộng candidate pool trung gian từ 150 lên **400 ứng viên (`--cand_buffer 400`)** với cơ chế đa dạng hóa cấp độ Document (tối đa 2 chunks/doc trong buffer) nhằm đảm bảo luôn có ít nhất 200 tài liệu duy nhất cạnh tranh vào Top 100.
   - Nạp thêm khối chỉ mục hợp lệ mới **`data/indices/tier 2/600-700k/index`** (194.200 chunks, 50.000 docs).
@@ -23,7 +23,7 @@
     ```
   - **Dữ liệu quét:** Đúng **20 khối chỉ mục DUY NHẤT** (13 khối Tier 1 và 7 khối Tier 2).
   - **Thời gian tìm kiếm:** **637.25 giây (~10.6 phút)**.
-  - **File nén đầu ra:** [`submission_bgem3_hybrid_w02_exp29.zip`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/submission_bgem3_hybrid_w02_exp29.zip) dung lượng **92.87 MB** (đạt chuẩn an toàn `< 100 MB`).
+  - **File nén đầu ra:** `submission_bgem3_hybrid_w02_exp29.zip` dung lượng **92.87 MB** (đạt chuẩn an toàn `< 100 MB`).
 - **Kiểm định Chất lượng File Submission:**
   - 100% queries (1200/1200) đạt đủ chính xác **100 docs** và **98 chunks**.
   - Không có bất kỳ doc hoặc chunk nào bị trùng lặp trong từng query.

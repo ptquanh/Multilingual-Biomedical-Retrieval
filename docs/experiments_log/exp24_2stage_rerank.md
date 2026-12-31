@@ -22,7 +22,7 @@
     ```
   - Reranker: `BAAI/bge-reranker-v2-m3` (FP16, batch_size=64, max_length=512).
   - VRAM Management: Tự động giải phóng `model` BGE-M3 và dọn bộ nhớ cache (`torch.cuda.empty_cache()`) trước khi tải Reranker, đảm bảo hoạt động an toàn tuyệt đối trên RTX 3050 Ti 4GB VRAM.
-  - File ZIP sinh ra: [`submission_bgem3_rerank_cand200_top100.zip`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/submission_bgem3_rerank_cand200_top100.zip) dung lượng **82.78 MB** (đạt chuẩn an toàn `< 100 MB`).
+  - File ZIP sinh ra: `submission_bgem3_rerank_cand200_top100.zip` dung lượng **82.78 MB** (đạt chuẩn an toàn `< 100 MB`).
 - **Kết quả:**
   - `FINAL_SCORE: 0.1835` _(Giảm từ mốc 0.2121 của Exp 21 và 0.2110 của Exp 23)_
   - `DOCS_F2MACRO: 0.2024` | `DOCS_PRECISION: 0.1602` | `DOCS_RECALL: 0.2616`

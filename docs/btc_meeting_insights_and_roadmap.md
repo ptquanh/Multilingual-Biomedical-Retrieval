@@ -2,7 +2,7 @@
 
 > **Ngày họp:** 12/10/2026  
 > **Nguồn tin:** Chỉ đạo & định hướng trực tiếp từ Ban Tổ Chức (BTC) cuộc thi  
-> **Tài liệu liên quan:** [`docs/experiments_log.md`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/docs/experiments_log.md) | [`docs/improvement_strategy_and_exp29.md`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/docs/improvement_strategy_and_exp29.md)
+> **Tài liệu liên quan:** [`docs/experiments_log.md`](experiments_log.md) | [`docs/improvement_strategy_and_exp29.md`](improvement_strategy_and_exp29.md)
 
 ---
 

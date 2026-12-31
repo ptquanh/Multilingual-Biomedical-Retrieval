@@ -1,7 +1,7 @@
 # CHIẾN LƯỢC TỐI ƯU HÓA ĐIỂM SỐ & KẾ HOẠCH THỰC NGHIỆM EXP 29+
 
 > **Dự án:** Medical Information Retrieval (R2AI Stage 3 2026)  
-> **Tài liệu tham chiếu:** [`docs/experiments_log.md`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/docs/experiments_log.md)  
+> **Tài liệu tham chiếu:** [`docs/experiments_log.md`](experiments_log.md)  
 > **Thời gian cập nhật:** 12/10/2026  
 
 ---
@@ -43,7 +43,7 @@ Quét chữ ký tài liệu trên toàn bộ 22 khối trong `data/indices` phá
 - `data/indices/tier 1/1400-1500k/index` **trùng lặp 100%** với `data/indices/tier 1/1300-1400k/index` (cùng 166,093 chunks, cùng dải `doc_id` 681 → 4005839).
 
 ### 2.2. Lỗ hổng 2: Candidate Buffer Starvation (Bóp nghẹt Pool Ứng viên)
-Trong [`scripts/run_submission.py`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/scripts/run_submission.py#L338-L344):
+Trong `scripts/run_submission.py` (dòng 338–344):
 ```python
 cand_limit = max(args.top_docs, args.top_chunks) + 50  # = 150
 if len(cfg["results"][q_idx]) > cand_limit:

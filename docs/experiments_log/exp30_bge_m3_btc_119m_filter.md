@@ -24,7 +24,7 @@
     ```
   - **Bộ lọc Corpus:** Lọc tự động đối soát với 1.194.469 ID hợp lệ. Giữ lại **436.756 tài liệu hợp lệ**, loại bỏ 1.545.286 tài liệu rác.
   - **Dữ liệu quét:** 20 khối chỉ mục DUY NHẤT.
-  - **File nén đầu ra:** [`submission_bgem3_top100.zip`](file:///d:/CODE%20PLAYGROUND/Projects/Competitions/R2AI-Stage-3-2026/submission_bgem3_top100.zip) dung lượng **95.03 MB** (đạt chuẩn an toàn `< 100 MB`).
+  - **File nén đầu ra:** `submission_bgem3_top100.zip` dung lượng **95.03 MB** (đạt chuẩn an toàn `< 100 MB`).
 - **Kết quả Thực tế (Chấm trên hệ thống BTC):**
   - **`FINAL_SCORE: 0.2499`** 🏆 **(ALL-TIME HIGH - TĂNG +0.0075 / +3.1% SO VỚI EXP 29)**
   - `DOCS_F2MACRO: 0.2667` (Kỷ lục mới, tăng +0.0075)
